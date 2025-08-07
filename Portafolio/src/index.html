@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portafolio de Proyectos</title>
+
+    <!-- Fuente futurista Orbitron -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap" rel="stylesheet" />
+
+    <!-- Íconos (opcional) -->
+    <script src="https://kit.fontawesome.com/yourkitcode.js" crossorigin="anonymous"></script>
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="styles/main.css" />
+</head>
+
+<body>
+    <header>
+        <h1>Mi Portafolio</h1>
+        <nav>
+            <ul>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#testimonios">Testimonios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- SOBRE MÍ -->
+        <div id="sobre-mi">
+            <h2 style="text-align:center;">🧑‍💻 Sobre mí</h2>
+            <p style="max-width: 800px; margin: auto; text-align: center;">
+                Soy Jesús Felipe, desarrollador web con experiencia en React, Laravel, Node.js y tecnologías móviles. Me
+                apasiona crear soluciones tecnológicas modernas, funcionales y visualmente atractivas.
+            </p>
+        </div>
+
+        <!-- HABILIDADES -->
+        <div id="habilidades">
+            <h2 style="text-align:center;">🛠️ Habilidades</h2>
+            <ul
+                style="display: flex; justify-content: center; flex-wrap: wrap; gap: 1.5rem; list-style: none; padding: 0;">
+                <li>✔️ JavaScript / TypeScript</li>
+                <li>✔️ React / React Native</li>
+                <li>✔️ Laravel / PHP</li>
+                <li>✔️ Node.js / Express</li>
+                <li>✔️ MySQL / MongoDB</li>
+                <li>✔️ Git / GitHub / AWS</li>
+            </ul>
+        </div>
+
+        <!-- PROYECTOS -->
+        <div id="proyectos">
+            <h2 style="text-align:center;">🚀 Proyectos Destacados</h2>
+            <div class="proyectos-container">
+                <!-- Se cargan dinámicamente -->
+            </div>
+        </div>
+
+        <!-- SERVICIOS -->
+        <div id="servicios">
+            <h2 style="text-align:center;">🧩 Servicios</h2>
+            <ul
+                style="display: flex; justify-content: center; flex-wrap: wrap; gap: 2rem; list-style: none; padding: 0;">
+                <li>💼 Desarrollo Web Full Stack</li>
+                <li>📱 Aplicaciones Móviles (Expo / React Native)</li>
+                <li>🔧 Mantenimiento de plataformas</li>
+                <li>☁️ Deploy en AWS / Hosting Web</li>
+            </ul>
+        </div>
+
+        <!-- TESTIMONIOS -->
+        <div id="testimonios">
+            <h2 style="text-align:center;">🗣️ Testimonios</h2>
+            <div style="max-width: 800px; margin: auto; text-align: center;">
+                <p>"Trabajar con Jesús fue increíble. Siempre entregó a tiempo y con excelente calidad." – Cliente A</p>
+                <p>"Muy profesional y atento a los detalles. Lo recomiendo totalmente." – Cliente B</p>
+            </div>
+        </div>
+
+        <!-- CONTACTO -->
+        <div id="contacto">
+            <h2 style="text-align:center; margin-top:3rem;">📡 Contacto</h2>
+            <ul style="list-style:none; padding:0; text-align:center;">
+                <li><a href="mailto:al222310418@gmail.com" target="_blank">📧 Correo</a></li>
+                <li><a href="https://wa.me/527223648734" target="_blank">💬 WhatsApp</a></li>
+                <li><a href="https://instagram.com/YisusFA12" target="_blank">📸 Instagram</a></li>
+                <li><a href="https://github.com/JesusFelipeA" target="_blank">💻 GitHub</a></li>
+                <li><a href="https://olink.ai/22192/sr/41639" target="_blank">🌐 Facebook</a></li>
+            </ul>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Jesús Felipe. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Animaciones de entrada -->
+    <script>
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        });
+
+        document.querySelectorAll('.proyecto-card').forEach(card => {
+            observer.observe(card);
+        });
+    </script>
+    <script src="scripts/main.js"></script>
+</body>
+
+</html>
